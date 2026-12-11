@@ -1,0 +1,871 @@
+{
+  "when": "2026-12-11T11:10:05.432Z",
+  "url": "http://localhost:4173/",
+  "checks": [
+    {
+      "name": "[1440×900 first paint, light stored] light palette before main.js/three.js run",
+      "pass": true,
+      "detail": "booted=false, data-theme=light, theme-color=#f5f3f2, html bg=rgb(245, 243, 242)"
+    },
+    {
+      "name": "[1440×900 dark] WebGL scene running, 14 cards ready",
+      "pass": true,
+      "detail": "stub=false"
+    },
+    {
+      "name": "[1440×900 dark] starts in dark theme",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809"
+    },
+    {
+      "name": "[1440×900 dark] idle: counter \"01\", title \"Night Apex\"",
+      "pass": true,
+      "detail": "01 / Night Apex"
+    },
+    {
+      "name": "[1440×900 dark] no horizontal scroll",
+      "pass": true,
+      "detail": "1440 ≤ 1440"
+    },
+    {
+      "name": "[1440×900 dark] expected elements visible",
+      "pass": true,
+      "detail": "word, tag, nav, cap, counter, meter, bar, title, ticks, hint"
+    },
+    {
+      "name": "[1440×900 dark] no overlap among wordmark/tagline/nav/caption/meter",
+      "pass": true,
+      "detail": "clear"
+    },
+    {
+      "name": "[1440×900 dark] desktop: vertical meter at the right edge",
+      "pass": true,
+      "detail": "meter [1371,240 → 1406,660]"
+    },
+    {
+      "name": "[1440×900 dark] idle big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [40,760 → 456,859]"
+    },
+    {
+      "name": "[1440×900 dark] one wheel notch → \"02\" \"Long Exposure\", bar filled, hint gone",
+      "pass": true,
+      "detail": "counter=02, title=Long Exposure, fill=0.0769, hintGone=true, disp=1.000"
+    },
+    {
+      "name": "[1440×900 dark] after wheel big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [40,760 → 585,859]"
+    },
+    {
+      "name": "[1440×900 dark] hover: pill on with \"Long Exposure\", cursor visible",
+      "pass": true,
+      "detail": "pillOn=true, name=Long Exposure, cursor=pointer/auto/auto"
+    },
+    {
+      "name": "[1440×900 dark] click opens case \"Long Exposure\" (layer not inert)",
+      "pass": true,
+      "detail": "open=true, brand=Long Exposure"
+    },
+    {
+      "name": "[1440×900 dark] stats reached final text",
+      "pass": true,
+      "detail": "[[\"9M\",\"film views\"],[\"30 s\",\"per exposure\"]]"
+    },
+    {
+      "name": "[1440×900 dark] close button visible",
+      "pass": true,
+      "detail": "opacity=1, [1358,18 → 1400,60]"
+    },
+    {
+      "name": "[1440×900 dark] case panel text clear of the close button",
+      "pass": true,
+      "detail": "panel [980,215 → 1400,709], close [1358,18 → 1400,60]"
+    },
+    {
+      "name": "[1440×900 dark] no horizontal scroll (case open)",
+      "pass": true,
+      "detail": "1440 ≤ 1440"
+    },
+    {
+      "name": "[1440×900 dark] opened card stays in the viewport and clear of the panel text at pointer (±1,0),(0,0),(0,±1)",
+      "pass": true,
+      "detail": "(-1,0) card [18,175 → 907,751] slot [58,104 → 922,820]; (0,0) card [57,192 → 922,732] slot [58,104 → 922,820]; (1,0) card [100,175 → 931,751] slot [58,104 → 922,820]; (0,1) card [39,186 → 928,724] slot [58,104 → 922,820]; (0,-1) card [39,200 → 928,739] slot [58,104 → 922,820]"
+    },
+    {
+      "name": "[1440×900 dark] ArrowRight switches to \"Flagfall\"",
+      "pass": true,
+      "detail": "brand=Flagfall, stats=[[\"18k\",\"new members\"],[\"+27%\",\"renewals\"]]"
+    },
+    {
+      "name": "[1440×900 dark] Escape closes the case",
+      "pass": true,
+      "detail": "open=false"
+    },
+    {
+      "name": "[1440×900 dark] theme toggle → light",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2, rw-theme=light"
+    },
+    {
+      "name": "[1440×900 dark] theme persisted after reload",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2"
+    },
+    {
+      "name": "[1440×900 dark] Index opens with rows visible",
+      "pass": true,
+      "detail": "open=true, rows 14/14 in view, list [40,216 → 520,860]"
+    },
+    {
+      "name": "[1440×900 dark] Contact opens and closes the Index",
+      "pass": true,
+      "detail": "contact=true, index=false"
+    },
+    {
+      "name": "[1440×900 dark] Escape closes everything",
+      "pass": true,
+      "detail": "contact=false, index=false, case=false"
+    },
+    {
+      "name": "[1440×900 dark] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "[1440×900 light] WebGL scene running, 14 cards ready",
+      "pass": true,
+      "detail": "stub=false"
+    },
+    {
+      "name": "[1440×900 light] starts in light theme",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2"
+    },
+    {
+      "name": "[1440×900 light] idle: counter \"01\", title \"Night Apex\"",
+      "pass": true,
+      "detail": "01 / Night Apex"
+    },
+    {
+      "name": "[1440×900 light] no horizontal scroll",
+      "pass": true,
+      "detail": "1440 ≤ 1440"
+    },
+    {
+      "name": "[1440×900 light] expected elements visible",
+      "pass": true,
+      "detail": "word, tag, nav, cap, counter, meter, bar, title, ticks, hint"
+    },
+    {
+      "name": "[1440×900 light] no overlap among wordmark/tagline/nav/caption/meter",
+      "pass": true,
+      "detail": "clear"
+    },
+    {
+      "name": "[1440×900 light] desktop: vertical meter at the right edge",
+      "pass": true,
+      "detail": "meter [1371,240 → 1406,660]"
+    },
+    {
+      "name": "[1440×900 light] idle big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [40,760 → 456,859]"
+    },
+    {
+      "name": "[1440×900 light] one wheel notch → \"02\" \"Long Exposure\", bar filled, hint gone",
+      "pass": true,
+      "detail": "counter=02, title=Long Exposure, fill=0.0769, hintGone=true, disp=1.000"
+    },
+    {
+      "name": "[1440×900 light] after wheel big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [40,760 → 585,859]"
+    },
+    {
+      "name": "[1440×900 light] hover: pill on with \"Long Exposure\", cursor visible",
+      "pass": true,
+      "detail": "pillOn=true, name=Long Exposure, cursor=pointer/auto/auto"
+    },
+    {
+      "name": "[1440×900 light] click opens case \"Long Exposure\" (layer not inert)",
+      "pass": true,
+      "detail": "open=true, brand=Long Exposure"
+    },
+    {
+      "name": "[1440×900 light] stats reached final text",
+      "pass": true,
+      "detail": "[[\"9M\",\"film views\"],[\"30 s\",\"per exposure\"]]"
+    },
+    {
+      "name": "[1440×900 light] close button visible",
+      "pass": true,
+      "detail": "opacity=1, [1358,18 → 1400,60]"
+    },
+    {
+      "name": "[1440×900 light] case panel text clear of the close button",
+      "pass": true,
+      "detail": "panel [980,215 → 1400,709], close [1358,18 → 1400,60]"
+    },
+    {
+      "name": "[1440×900 light] no horizontal scroll (case open)",
+      "pass": true,
+      "detail": "1440 ≤ 1440"
+    },
+    {
+      "name": "[1440×900 light] ArrowRight switches to \"Flagfall\"",
+      "pass": true,
+      "detail": "brand=Flagfall, stats=[[\"18k\",\"new members\"],[\"+27%\",\"renewals\"]]"
+    },
+    {
+      "name": "[1440×900 light] Escape closes the case",
+      "pass": true,
+      "detail": "open=false"
+    },
+    {
+      "name": "[1440×900 light] theme toggle → dark",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809, rw-theme=dark"
+    },
+    {
+      "name": "[1440×900 light] theme persisted after reload",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809"
+    },
+    {
+      "name": "[1440×900 light] Index opens with rows visible",
+      "pass": true,
+      "detail": "open=true, rows 14/14 in view, list [40,216 → 520,860]"
+    },
+    {
+      "name": "[1440×900 light] Contact opens and closes the Index",
+      "pass": true,
+      "detail": "contact=true, index=false"
+    },
+    {
+      "name": "[1440×900 light] Escape closes everything",
+      "pass": true,
+      "detail": "contact=false, index=false, case=false"
+    },
+    {
+      "name": "[1440×900 light] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "[768×1024 dark] WebGL scene running, 14 cards ready",
+      "pass": true,
+      "detail": "stub=false"
+    },
+    {
+      "name": "[768×1024 dark] starts in dark theme",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809"
+    },
+    {
+      "name": "[768×1024 dark] idle: counter \"01\", title \"Night Apex\"",
+      "pass": true,
+      "detail": "01 / Night Apex"
+    },
+    {
+      "name": "[768×1024 dark] no horizontal scroll",
+      "pass": true,
+      "detail": "768 ≤ 768"
+    },
+    {
+      "name": "[768×1024 dark] expected elements visible",
+      "pass": true,
+      "detail": "word, tag, nav, cap, counter, meter, bar, title, ticks, hint"
+    },
+    {
+      "name": "[768×1024 dark] no overlap among wordmark/tagline/nav/caption/meter",
+      "pass": true,
+      "detail": "clear"
+    },
+    {
+      "name": "[768×1024 dark] desktop: vertical meter at the right edge",
+      "pass": true,
+      "detail": "meter [716,302 → 751,722]"
+    },
+    {
+      "name": "[768×1024 dark] idle big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [23,926 → 245,978]"
+    },
+    {
+      "name": "[768×1024 dark] one wheel notch → \"02\" \"Long Exposure\", bar filled, hint gone",
+      "pass": true,
+      "detail": "counter=02, title=Long Exposure, fill=0.0769, hintGone=true, disp=1.000"
+    },
+    {
+      "name": "[768×1024 dark] after wheel big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [23,926 → 314,978]"
+    },
+    {
+      "name": "[768×1024 dark] hover: pill on with \"Long Exposure\", cursor visible",
+      "pass": true,
+      "detail": "pillOn=true, name=Long Exposure, cursor=pointer/auto/auto"
+    },
+    {
+      "name": "[768×1024 dark] click opens case \"Long Exposure\" (layer not inert)",
+      "pass": true,
+      "detail": "open=true, brand=Long Exposure"
+    },
+    {
+      "name": "[768×1024 dark] stats reached final text",
+      "pass": true,
+      "detail": "[[\"9M\",\"film views\"],[\"30 s\",\"per exposure\"]]"
+    },
+    {
+      "name": "[768×1024 dark] close button visible",
+      "pass": true,
+      "detail": "opacity=1, [703,18 → 745,60]"
+    },
+    {
+      "name": "[768×1024 dark] case panel text clear of the close button",
+      "pass": true,
+      "detail": "panel [445,290 → 745,758], close [703,18 → 745,60]"
+    },
+    {
+      "name": "[768×1024 dark] no horizontal scroll (case open)",
+      "pass": true,
+      "detail": "768 ≤ 768"
+    },
+    {
+      "name": "[768×1024 dark] opened card stays in the viewport and clear of the panel text at pointer (±1,0),(0,0),(0,±1)",
+      "pass": true,
+      "detail": "(-1,0) card [21,401 → 412,648] slot [31,104 → 414,944]; (0,0) card [31,404 → 414,644] slot [31,104 → 414,944]; (1,0) card [44,401 → 413,648] slot [31,104 → 414,944]; (0,1) card [26,403 → 415,641] slot [31,104 → 414,944]; (0,-1) card [26,406 → 415,645] slot [31,104 → 414,944]"
+    },
+    {
+      "name": "[768×1024 dark] ArrowRight switches to \"Flagfall\"",
+      "pass": true,
+      "detail": "brand=Flagfall, stats=[[\"18k\",\"new members\"],[\"+27%\",\"renewals\"]]"
+    },
+    {
+      "name": "[768×1024 dark] Escape closes the case",
+      "pass": true,
+      "detail": "open=false"
+    },
+    {
+      "name": "[768×1024 dark] theme toggle → light",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2, rw-theme=light"
+    },
+    {
+      "name": "[768×1024 dark] theme persisted after reload",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2"
+    },
+    {
+      "name": "[768×1024 dark] Index opens with rows visible",
+      "pass": true,
+      "detail": "open=true, rows 14/14 in view, list [23,337 → 503,980]"
+    },
+    {
+      "name": "[768×1024 dark] Contact opens and closes the Index",
+      "pass": true,
+      "detail": "contact=true, index=false"
+    },
+    {
+      "name": "[768×1024 dark] Escape closes everything",
+      "pass": true,
+      "detail": "contact=false, index=false, case=false"
+    },
+    {
+      "name": "[768×1024 dark] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "[768×1024 light] WebGL scene running, 14 cards ready",
+      "pass": true,
+      "detail": "stub=false"
+    },
+    {
+      "name": "[768×1024 light] starts in light theme",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2"
+    },
+    {
+      "name": "[768×1024 light] idle: counter \"01\", title \"Night Apex\"",
+      "pass": true,
+      "detail": "01 / Night Apex"
+    },
+    {
+      "name": "[768×1024 light] no horizontal scroll",
+      "pass": true,
+      "detail": "768 ≤ 768"
+    },
+    {
+      "name": "[768×1024 light] expected elements visible",
+      "pass": true,
+      "detail": "word, tag, nav, cap, counter, meter, bar, title, ticks, hint"
+    },
+    {
+      "name": "[768×1024 light] no overlap among wordmark/tagline/nav/caption/meter",
+      "pass": true,
+      "detail": "clear"
+    },
+    {
+      "name": "[768×1024 light] desktop: vertical meter at the right edge",
+      "pass": true,
+      "detail": "meter [716,302 → 751,722]"
+    },
+    {
+      "name": "[768×1024 light] idle big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [23,926 → 245,978]"
+    },
+    {
+      "name": "[768×1024 light] one wheel notch → \"02\" \"Long Exposure\", bar filled, hint gone",
+      "pass": true,
+      "detail": "counter=02, title=Long Exposure, fill=0.0769, hintGone=true, disp=1.000"
+    },
+    {
+      "name": "[768×1024 light] after wheel big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [23,926 → 314,978]"
+    },
+    {
+      "name": "[768×1024 light] hover: pill on with \"Long Exposure\", cursor visible",
+      "pass": true,
+      "detail": "pillOn=true, name=Long Exposure, cursor=pointer/auto/auto"
+    },
+    {
+      "name": "[768×1024 light] click opens case \"Long Exposure\" (layer not inert)",
+      "pass": true,
+      "detail": "open=true, brand=Long Exposure"
+    },
+    {
+      "name": "[768×1024 light] stats reached final text",
+      "pass": true,
+      "detail": "[[\"9M\",\"film views\"],[\"30 s\",\"per exposure\"]]"
+    },
+    {
+      "name": "[768×1024 light] close button visible",
+      "pass": true,
+      "detail": "opacity=1, [703,18 → 745,60]"
+    },
+    {
+      "name": "[768×1024 light] case panel text clear of the close button",
+      "pass": true,
+      "detail": "panel [445,290 → 745,758], close [703,18 → 745,60]"
+    },
+    {
+      "name": "[768×1024 light] no horizontal scroll (case open)",
+      "pass": true,
+      "detail": "768 ≤ 768"
+    },
+    {
+      "name": "[768×1024 light] ArrowRight switches to \"Flagfall\"",
+      "pass": true,
+      "detail": "brand=Flagfall, stats=[[\"18k\",\"new members\"],[\"+27%\",\"renewals\"]]"
+    },
+    {
+      "name": "[768×1024 light] Escape closes the case",
+      "pass": true,
+      "detail": "open=false"
+    },
+    {
+      "name": "[768×1024 light] theme toggle → dark",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809, rw-theme=dark"
+    },
+    {
+      "name": "[768×1024 light] theme persisted after reload",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809"
+    },
+    {
+      "name": "[768×1024 light] Index opens with rows visible",
+      "pass": true,
+      "detail": "open=true, rows 14/14 in view, list [23,337 → 503,980]"
+    },
+    {
+      "name": "[768×1024 light] Contact opens and closes the Index",
+      "pass": true,
+      "detail": "contact=true, index=false"
+    },
+    {
+      "name": "[768×1024 light] Escape closes everything",
+      "pass": true,
+      "detail": "contact=false, index=false, case=false"
+    },
+    {
+      "name": "[768×1024 light] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "[390×844 dark] WebGL scene running, 14 cards ready",
+      "pass": true,
+      "detail": "stub=false"
+    },
+    {
+      "name": "[390×844 dark] starts in dark theme",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809"
+    },
+    {
+      "name": "[390×844 dark] idle: counter \"01\", title \"Night Apex\"",
+      "pass": true,
+      "detail": "01 / Night Apex"
+    },
+    {
+      "name": "[390×844 dark] no horizontal scroll",
+      "pass": true,
+      "detail": "390 ≤ 390"
+    },
+    {
+      "name": "[390×844 dark] expected elements visible",
+      "pass": true,
+      "detail": "word, tag, nav, cap, counter, meter, bar, title"
+    },
+    {
+      "name": "[390×844 dark] no overlap among wordmark/tagline/nav/caption/meter",
+      "pass": true,
+      "detail": "clear"
+    },
+    {
+      "name": "[390×844 dark] ≤760: horizontal meter bar at the bottom, hint + ticks hidden",
+      "pass": true,
+      "detail": "meter [16,821 → 374,822], hint none, ticks none"
+    },
+    {
+      "name": "[390×844 dark] idle big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [16,750 → 212,797]"
+    },
+    {
+      "name": "[390×844 dark] one wheel notch → \"02\" \"Long Exposure\", bar filled, hint gone",
+      "pass": true,
+      "detail": "counter=02, title=Long Exposure, fill=0.0769, hintGone=true, disp=0.999"
+    },
+    {
+      "name": "[390×844 dark] after wheel big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [16,750 → 273,797]"
+    },
+    {
+      "name": "[390×844 dark] click opens case \"Long Exposure\" (layer not inert)",
+      "pass": true,
+      "detail": "open=true, brand=Long Exposure"
+    },
+    {
+      "name": "[390×844 dark] stats reached final text",
+      "pass": true,
+      "detail": "[[\"9M\",\"film views\"],[\"30 s\",\"per exposure\"]]"
+    },
+    {
+      "name": "[390×844 dark] close button visible",
+      "pass": true,
+      "detail": "opacity=1, [332,16 → 374,58]"
+    },
+    {
+      "name": "[390×844 dark] case panel text clear of the close button",
+      "pass": true,
+      "detail": "panel [16,332 → 374,786], close [332,16 → 374,58]"
+    },
+    {
+      "name": "[390×844 dark] no horizontal scroll (case open)",
+      "pass": true,
+      "detail": "390 ≤ 390"
+    },
+    {
+      "name": "[390×844 dark] opened card stays in the viewport and clear of the panel text at pointer (±1,0),(0,0),(0,±1)",
+      "pass": true,
+      "detail": "(-1,0) card [11,75 → 366,316] slot [16,88 → 374,312]; (0,0) card [16,88 → 374,312] slot [16,88 → 374,312]; (1,0) card [24,75 → 379,316] slot [16,88 → 374,312]; (0,1) card [13,83 → 377,313] slot [16,88 → 374,312]; (0,-1) card [13,94 → 377,309] slot [16,88 → 374,312]"
+    },
+    {
+      "name": "[390×844 dark] ArrowRight switches to \"Flagfall\"",
+      "pass": true,
+      "detail": "brand=Flagfall, stats=[[\"18k\",\"new members\"],[\"+27%\",\"renewals\"]]"
+    },
+    {
+      "name": "[390×844 dark] Escape closes the case",
+      "pass": true,
+      "detail": "open=false"
+    },
+    {
+      "name": "[390×844 dark] theme toggle → light",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2, rw-theme=light"
+    },
+    {
+      "name": "[390×844 dark] theme persisted after reload",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2"
+    },
+    {
+      "name": "[390×844 dark] Index opens with rows visible",
+      "pass": true,
+      "detail": "open=true, rows 14/14 in view, list [16,171 → 374,806]"
+    },
+    {
+      "name": "[390×844 dark] Contact opens and closes the Index",
+      "pass": true,
+      "detail": "contact=true, index=false"
+    },
+    {
+      "name": "[390×844 dark] Escape closes everything",
+      "pass": true,
+      "detail": "contact=false, index=false, case=false"
+    },
+    {
+      "name": "[390×844 dark] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "[390×844 light] WebGL scene running, 14 cards ready",
+      "pass": true,
+      "detail": "stub=false"
+    },
+    {
+      "name": "[390×844 light] starts in light theme",
+      "pass": true,
+      "detail": "data-theme=light, theme-color=#f5f3f2"
+    },
+    {
+      "name": "[390×844 light] idle: counter \"01\", title \"Night Apex\"",
+      "pass": true,
+      "detail": "01 / Night Apex"
+    },
+    {
+      "name": "[390×844 light] no horizontal scroll",
+      "pass": true,
+      "detail": "390 ≤ 390"
+    },
+    {
+      "name": "[390×844 light] expected elements visible",
+      "pass": true,
+      "detail": "word, tag, nav, cap, counter, meter, bar, title"
+    },
+    {
+      "name": "[390×844 light] no overlap among wordmark/tagline/nav/caption/meter",
+      "pass": true,
+      "detail": "clear"
+    },
+    {
+      "name": "[390×844 light] ≤760: horizontal meter bar at the bottom, hint + ticks hidden",
+      "pass": true,
+      "detail": "meter [16,821 → 374,822], hint none, ticks none"
+    },
+    {
+      "name": "[390×844 light] idle big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [16,750 → 212,797]"
+    },
+    {
+      "name": "[390×844 light] one wheel notch → \"02\" \"Long Exposure\", bar filled, hint gone",
+      "pass": true,
+      "detail": "counter=02, title=Long Exposure, fill=0.0769, hintGone=true, disp=0.999"
+    },
+    {
+      "name": "[390×844 light] after wheel big title not covered by a visible card (projected bounds)",
+      "pass": true,
+      "detail": "title [16,750 → 273,797]"
+    },
+    {
+      "name": "[390×844 light] click opens case \"Long Exposure\" (layer not inert)",
+      "pass": true,
+      "detail": "open=true, brand=Long Exposure"
+    },
+    {
+      "name": "[390×844 light] stats reached final text",
+      "pass": true,
+      "detail": "[[\"9M\",\"film views\"],[\"30 s\",\"per exposure\"]]"
+    },
+    {
+      "name": "[390×844 light] close button visible",
+      "pass": true,
+      "detail": "opacity=1, [332,16 → 374,58]"
+    },
+    {
+      "name": "[390×844 light] case panel text clear of the close button",
+      "pass": true,
+      "detail": "panel [16,332 → 374,786], close [332,16 → 374,58]"
+    },
+    {
+      "name": "[390×844 light] no horizontal scroll (case open)",
+      "pass": true,
+      "detail": "390 ≤ 390"
+    },
+    {
+      "name": "[390×844 light] ArrowRight switches to \"Flagfall\"",
+      "pass": true,
+      "detail": "brand=Flagfall, stats=[[\"18k\",\"new members\"],[\"+27%\",\"renewals\"]]"
+    },
+    {
+      "name": "[390×844 light] Escape closes the case",
+      "pass": true,
+      "detail": "open=false"
+    },
+    {
+      "name": "[390×844 light] theme toggle → dark",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809, rw-theme=dark"
+    },
+    {
+      "name": "[390×844 light] theme persisted after reload",
+      "pass": true,
+      "detail": "data-theme=dark, theme-color=#0d0809"
+    },
+    {
+      "name": "[390×844 light] Index opens with rows visible",
+      "pass": true,
+      "detail": "open=true, rows 14/14 in view, list [16,171 → 374,806]"
+    },
+    {
+      "name": "[390×844 light] Contact opens and closes the Index",
+      "pass": true,
+      "detail": "contact=true, index=false"
+    },
+    {
+      "name": "[390×844 light] Escape closes everything",
+      "pass": true,
+      "detail": "contact=false, index=false, case=false"
+    },
+    {
+      "name": "[390×844 light] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "[1440×900 reduced-motion] intro skipped: counter \"01\" and disp ≈ 0 from the first frame",
+      "pass": true,
+      "detail": "disp at load 0, +150 ms 0, counter 01"
+    },
+    {
+      "name": "[1440×900 reduced-motion] CSS animations run in .001 ms",
+      "pass": true,
+      "detail": "animation-duration=1e-06s"
+    },
+    {
+      "name": "[1440×900 reduced-motion] wheel notch settles on \"02\" quickly",
+      "pass": true,
+      "detail": "counter=02, disp=0.9999999999997234"
+    },
+    {
+      "name": "[1440×900 reduced-motion] Enter opens the case; card cross-fades exactly into the slot",
+      "pass": true,
+      "detail": "card [58,192 → 922,732] (w 864.8), slot [58,104 → 922,820] F=864.8"
+    },
+    {
+      "name": "[1440×900 reduced-motion] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] stub scene + fallback row of 14 shown",
+      "pass": true,
+      "detail": "stub=true, hidden=false, buttons=14"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] meter hidden in fallback mode",
+      "pass": true,
+      "detail": "display=none"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] all 14 row buttons fully visible and clickable when scrolled to",
+      "pass": true,
+      "detail": "all reachable"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] no horizontal page scroll",
+      "pass": true,
+      "detail": "1440 ≤ 1440"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] fallback row clear of the caption",
+      "pass": true,
+      "detail": "row [0,310 → 1440,590], caption [40,635 → 720,860]"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] clicking the 4th image opens \"Paddle Shift\"",
+      "pass": true,
+      "detail": "open=true, brand=Paddle Shift"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] case slot shows the card art, row steps aside",
+      "pass": true,
+      "detail": "canvas [58,192 → 922,732] in slot [58,104 → 922,820], opacity 1, row hidden"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] slot card clear of the panel text",
+      "pass": true,
+      "detail": "panel [980,204 → 1400,720]"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] ArrowRight switches case in fallback",
+      "pass": true,
+      "detail": "brand=Kerbline"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] Escape closes the case",
+      "pass": true,
+      "detail": "open=false"
+    },
+    {
+      "name": "[1440×900 no-WebGL fallback] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] stub scene + fallback row of 14 shown",
+      "pass": true,
+      "detail": "stub=true, hidden=false, buttons=14"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] meter hidden in fallback mode",
+      "pass": true,
+      "detail": "display=none"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] all 14 row buttons fully visible and clickable when scrolled to",
+      "pass": true,
+      "detail": "all reachable"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] no horizontal page scroll",
+      "pass": true,
+      "detail": "390 ≤ 390"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] fallback row clear of the caption",
+      "pass": true,
+      "detail": "row [0,344 → 390,500], caption [16,677 → 374,798]"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] clicking the 4th image opens \"Paddle Shift\"",
+      "pass": true,
+      "detail": "open=true, brand=Paddle Shift"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] case slot shows the card art, row steps aside",
+      "pass": true,
+      "detail": "canvas [16,88 → 374,312] in slot [16,88 → 374,312], opacity 1, row hidden"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] slot card clear of the panel text",
+      "pass": true,
+      "detail": "panel [16,332 → 374,808]"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] ArrowRight switches case in fallback",
+      "pass": true,
+      "detail": "brand=Kerbline"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] Escape closes the case",
+      "pass": true,
+      "detail": "open=false"
+    },
+    {
+      "name": "[390×844 no-WebGL fallback] zero console errors/warnings/page errors",
+      "pass": true,
+      "detail": "none"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Netlify CLI link state
+.netlify/
+
+# Node and tooling leftovers
+node_modules/
+*.log
+
+# Playwright raw output
+test-results/
+playwright-report/
+
+# OS files
+.DS_Store
+Thumbs.db

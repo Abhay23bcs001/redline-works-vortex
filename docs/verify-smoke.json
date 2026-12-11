@@ -1,0 +1,46 @@
+{
+  "when": "2026-12-11T12:02:11.222Z",
+  "url": "https://redline-works-vortex.netlify.app/",
+  "checks": [
+    {
+      "name": "WebGL scene running (not the stub)",
+      "pass": true,
+      "detail": "stub=false, renderer=ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "zero console errors/warnings, page errors, failed requests",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "canvas is non-blank and not a single flat colour",
+      "pass": true,
+      "detail": "1440×900, luma mean 29.4, std 46.0, 2439 colour buckets, dominant 14.9%"
+    },
+    {
+      "name": "document.fonts.check('800 64px \"Anybody Variable\"')",
+      "pass": true,
+      "detail": "check=true, face loaded=true"
+    },
+    {
+      "name": "all 14 card photos loaded",
+      "pass": true,
+      "detail": "14/14"
+    },
+    {
+      "name": "counter shows \"01\"",
+      "pass": true,
+      "detail": "current=\"01\", --idx=0"
+    },
+    {
+      "name": "title stack current item is \"Night Apex\"",
+      "pass": true,
+      "detail": "current=\"Night Apex\""
+    },
+    {
+      "name": "no horizontal scroll",
+      "pass": true,
+      "detail": "1440 ≤ 1440"
+    }
+  ]
+}

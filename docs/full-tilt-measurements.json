@@ -1,0 +1,891 @@
+[
+  {
+    "viewport": "1440×900",
+    "rows": [
+      {
+        "pointer": "(-1,0)",
+        "card": {
+          "left": 18.150455886213138,
+          "top": 174.63180412433363,
+          "right": 906.6286234734956,
+          "bottom": 750.9578848966318,
+          "width": 888.4781675872825,
+          "height": 576.3260807722982,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 57.59375,
+          "top": 104,
+          "right": 922.40625,
+          "bottom": 820,
+          "width": 864.8125,
+          "height": 716
+        },
+        "panelText": {
+          "left": 980,
+          "top": 215.15625,
+          "right": 1400,
+          "bottom": 708.828125,
+          "width": 420,
+          "height": 493.671875
+        },
+        "chrome": [
+          {
+            "left": 40,
+            "top": 22,
+            "right": 244.265625,
+            "bottom": 59.4375,
+            "width": 204.265625,
+            "height": 37.4375
+          },
+          {
+            "left": 40,
+            "top": 65.4375,
+            "right": 1171.859375,
+            "bottom": 83.625,
+            "width": 1131.859375,
+            "height": 18.1875
+          },
+          {
+            "left": 1358,
+            "top": 18,
+            "right": 1400,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 1440,
+        "vh": 900,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(0,0)",
+        "card": {
+          "left": 57.274647344106874,
+          "top": 191.62158697291423,
+          "right": 922.3085262831903,
+          "bottom": 732.3899638207504,
+          "width": 865.0338789390835,
+          "height": 540.7683768478362,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 57.59375,
+          "top": 104,
+          "right": 922.40625,
+          "bottom": 820,
+          "width": 864.8125,
+          "height": 716
+        },
+        "panelText": {
+          "left": 980,
+          "top": 215.15625,
+          "right": 1400,
+          "bottom": 708.828125,
+          "width": 420,
+          "height": 493.671875
+        },
+        "chrome": [
+          {
+            "left": 40,
+            "top": 22,
+            "right": 244.265625,
+            "bottom": 59.4375,
+            "width": 204.265625,
+            "height": 37.4375
+          },
+          {
+            "left": 40,
+            "top": 65.4375,
+            "right": 1171.859375,
+            "bottom": 83.625,
+            "width": 1131.859375,
+            "height": 18.1875
+          },
+          {
+            "left": 1358,
+            "top": 18,
+            "right": 1400,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 1440,
+        "vh": 900,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(1,0)",
+        "card": {
+          "left": 100.152283599699,
+          "top": 174.68824537603479,
+          "right": 931.3471365626094,
+          "bottom": 750.8969711089668,
+          "width": 831.1948529629104,
+          "height": 576.208725732932,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 57.59375,
+          "top": 104,
+          "right": 922.40625,
+          "bottom": 820,
+          "width": 864.8125,
+          "height": 716
+        },
+        "panelText": {
+          "left": 980,
+          "top": 215.15625,
+          "right": 1400,
+          "bottom": 708.828125,
+          "width": 420,
+          "height": 493.671875
+        },
+        "chrome": [
+          {
+            "left": 40,
+            "top": 22,
+            "right": 244.265625,
+            "bottom": 59.4375,
+            "width": 204.265625,
+            "height": 37.4375
+          },
+          {
+            "left": 40,
+            "top": 65.4375,
+            "right": 1171.859375,
+            "bottom": 83.625,
+            "width": 1131.859375,
+            "height": 18.1875
+          },
+          {
+            "left": 1358,
+            "top": 18,
+            "right": 1400,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 1440,
+        "vh": 900,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(0,1)",
+        "card": {
+          "left": 39.023341893353,
+          "top": 185.6619325623936,
+          "right": 928.2834760924515,
+          "bottom": 723.5110813179278,
+          "width": 889.2601341990985,
+          "height": 537.8491487555343,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 57.59375,
+          "top": 104,
+          "right": 922.40625,
+          "bottom": 820,
+          "width": 864.8125,
+          "height": 716
+        },
+        "panelText": {
+          "left": 980,
+          "top": 215.15625,
+          "right": 1400,
+          "bottom": 708.828125,
+          "width": 420,
+          "height": 493.671875
+        },
+        "chrome": [
+          {
+            "left": 40,
+            "top": 22,
+            "right": 244.265625,
+            "bottom": 59.4375,
+            "width": 204.265625,
+            "height": 37.4375
+          },
+          {
+            "left": 40,
+            "top": 65.4375,
+            "right": 1171.859375,
+            "bottom": 83.625,
+            "width": 1131.859375,
+            "height": 18.1875
+          },
+          {
+            "left": 1358,
+            "top": 18,
+            "right": 1400,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 1440,
+        "vh": 900,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(0,-1)",
+        "card": {
+          "left": 38.88758885576639,
+          "top": 199.91714224927915,
+          "right": 928.1236760194521,
+          "bottom": 738.8865725328518,
+          "width": 889.2360871636857,
+          "height": 538.9694302835726,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 57.59375,
+          "top": 104,
+          "right": 922.40625,
+          "bottom": 820,
+          "width": 864.8125,
+          "height": 716
+        },
+        "panelText": {
+          "left": 980,
+          "top": 215.15625,
+          "right": 1400,
+          "bottom": 708.828125,
+          "width": 420,
+          "height": 493.671875
+        },
+        "chrome": [
+          {
+            "left": 40,
+            "top": 22,
+            "right": 244.265625,
+            "bottom": 59.4375,
+            "width": 204.265625,
+            "height": 37.4375
+          },
+          {
+            "left": 40,
+            "top": 65.4375,
+            "right": 1171.859375,
+            "bottom": 83.625,
+            "width": 1131.859375,
+            "height": 18.1875
+          },
+          {
+            "left": 1358,
+            "top": 18,
+            "right": 1400,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 1440,
+        "vh": 900,
+        "chromeHits": []
+      }
+    ]
+  },
+  {
+    "viewport": "768×1024",
+    "rows": [
+      {
+        "pointer": "(-1,0)",
+        "card": {
+          "left": 20.76918868079136,
+          "top": 400.5310817621232,
+          "right": 411.5052230030366,
+          "bottom": 648.2783645038119,
+          "width": 390.73603432224525,
+          "height": 247.74728274168865,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 30.71875,
+          "top": 104,
+          "right": 414.25,
+          "bottom": 944,
+          "width": 383.53125,
+          "height": 840
+        },
+        "panelText": {
+          "left": 444.96875,
+          "top": 290.1875,
+          "right": 744.96875,
+          "bottom": 757.8125,
+          "width": 300,
+          "height": 467.625
+        },
+        "chrome": [
+          {
+            "left": 23.03125,
+            "top": 22,
+            "right": 175.84375,
+            "bottom": 50,
+            "width": 152.8125,
+            "height": 28
+          },
+          {
+            "left": 23.03125,
+            "top": 56,
+            "right": 516.828125,
+            "bottom": 74.1875,
+            "width": 493.796875,
+            "height": 18.1875
+          },
+          {
+            "left": 702.96875,
+            "top": 18,
+            "right": 744.96875,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 768,
+        "vh": 1024,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(0,0)",
+        "card": {
+          "left": 30.62984279631401,
+          "top": 404.11930835799194,
+          "right": 414.2422871994721,
+          "bottom": 643.8866681446798,
+          "width": 383.6124444031581,
+          "height": 239.76735978668785,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 30.71875,
+          "top": 104,
+          "right": 414.25,
+          "bottom": 944,
+          "width": 383.53125,
+          "height": 840
+        },
+        "panelText": {
+          "left": 444.96875,
+          "top": 290.1875,
+          "right": 744.96875,
+          "bottom": 757.8125,
+          "width": 300,
+          "height": 467.625
+        },
+        "chrome": [
+          {
+            "left": 23.03125,
+            "top": 22,
+            "right": 175.84375,
+            "bottom": 50,
+            "width": 152.8125,
+            "height": 28
+          },
+          {
+            "left": 23.03125,
+            "top": 56,
+            "right": 516.828125,
+            "bottom": 74.1875,
+            "width": 493.796875,
+            "height": 18.1875
+          },
+          {
+            "left": 702.96875,
+            "top": 18,
+            "right": 744.96875,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 768,
+        "vh": 1024,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(1,0)",
+        "card": {
+          "left": 43.56013785492354,
+          "top": 400.5439720673987,
+          "right": 413.3614308106663,
+          "bottom": 648.2576737976729,
+          "width": 369.8012929557428,
+          "height": 247.71370173027412,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 30.71875,
+          "top": 104,
+          "right": 414.25,
+          "bottom": 944,
+          "width": 383.53125,
+          "height": 840
+        },
+        "panelText": {
+          "left": 444.96875,
+          "top": 290.1875,
+          "right": 744.96875,
+          "bottom": 757.8125,
+          "width": 300,
+          "height": 467.625
+        },
+        "chrome": [
+          {
+            "left": 23.03125,
+            "top": 22,
+            "right": 175.84375,
+            "bottom": 50,
+            "width": 152.8125,
+            "height": 28
+          },
+          {
+            "left": 23.03125,
+            "top": 56,
+            "right": 516.828125,
+            "bottom": 74.1875,
+            "width": 493.796875,
+            "height": 18.1875
+          },
+          {
+            "left": 702.96875,
+            "top": 18,
+            "right": 744.96875,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 768,
+        "vh": 1024,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(0,1)",
+        "card": {
+          "left": 25.612237298989555,
+          "top": 403.1520434647656,
+          "right": 414.7023600377875,
+          "bottom": 641.4393216326907,
+          "width": 389.09012273879796,
+          "height": 238.28727816792514,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 30.71875,
+          "top": 104,
+          "right": 414.25,
+          "bottom": 944,
+          "width": 383.53125,
+          "height": 840
+        },
+        "panelText": {
+          "left": 444.96875,
+          "top": 290.1875,
+          "right": 744.96875,
+          "bottom": 757.8125,
+          "width": 300,
+          "height": 467.625
+        },
+        "chrome": [
+          {
+            "left": 23.03125,
+            "top": 22,
+            "right": 175.84375,
+            "bottom": 50,
+            "width": 152.8125,
+            "height": 28
+          },
+          {
+            "left": 23.03125,
+            "top": 56,
+            "right": 516.828125,
+            "bottom": 74.1875,
+            "width": 493.796875,
+            "height": 18.1875
+          },
+          {
+            "left": 702.96875,
+            "top": 18,
+            "right": 744.96875,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 768,
+        "vh": 1024,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(0,-1)",
+        "card": {
+          "left": 25.575724310149795,
+          "top": 406.2420623159339,
+          "right": 414.69048968799507,
+          "bottom": 645.1867437305617,
+          "width": 389.1147653778453,
+          "height": 238.94468141462784,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 30.71875,
+          "top": 104,
+          "right": 414.25,
+          "bottom": 944,
+          "width": 383.53125,
+          "height": 840
+        },
+        "panelText": {
+          "left": 444.96875,
+          "top": 290.1875,
+          "right": 744.96875,
+          "bottom": 757.8125,
+          "width": 300,
+          "height": 467.625
+        },
+        "chrome": [
+          {
+            "left": 23.03125,
+            "top": 22,
+            "right": 175.84375,
+            "bottom": 50,
+            "width": 152.8125,
+            "height": 28
+          },
+          {
+            "left": 23.03125,
+            "top": 56,
+            "right": 516.828125,
+            "bottom": 74.1875,
+            "width": 493.796875,
+            "height": 18.1875
+          },
+          {
+            "left": 702.96875,
+            "top": 18,
+            "right": 744.96875,
+            "bottom": 60,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 768,
+        "vh": 1024,
+        "chromeHits": []
+      }
+    ]
+  },
+  {
+    "viewport": "390×844",
+    "rows": [
+      {
+        "pointer": "(-1,0)",
+        "card": {
+          "left": 10.95473864086271,
+          "top": 75.23810432527075,
+          "right": 365.98717431455714,
+          "bottom": 315.6591455806555,
+          "width": 355.0324356736944,
+          "height": 240.42104125538475,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 16,
+          "top": 88,
+          "right": 374,
+          "bottom": 311.75,
+          "width": 358,
+          "height": 223.75
+        },
+        "panelText": {
+          "left": 16,
+          "top": 331.75,
+          "right": 374,
+          "bottom": 786.40625,
+          "width": 358,
+          "height": 454.65625
+        },
+        "chrome": [
+          {
+            "left": 16,
+            "top": 18,
+            "right": 146.984375,
+            "bottom": 42,
+            "width": 130.984375,
+            "height": 24
+          },
+          {
+            "left": 16,
+            "top": 60,
+            "right": 374,
+            "bottom": 76.796875,
+            "width": 358,
+            "height": 16.796875
+          },
+          {
+            "left": 332,
+            "top": 16,
+            "right": 374,
+            "bottom": 58,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 390,
+        "vh": 844,
+        "chromeHits": [
+          "tagline by 1.6 px (box [16,60 → 374,77])"
+        ]
+      },
+      {
+        "pointer": "(0,0)",
+        "card": {
+          "left": 15.947910287321942,
+          "top": 87.90260344357775,
+          "right": 373.94784361185737,
+          "bottom": 311.78213060814426,
+          "width": 357.99993332453545,
+          "height": 223.87952716456653,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 16,
+          "top": 88,
+          "right": 374,
+          "bottom": 311.75,
+          "width": 358,
+          "height": 223.75
+        },
+        "panelText": {
+          "left": 16,
+          "top": 331.75,
+          "right": 374,
+          "bottom": 786.40625,
+          "width": 358,
+          "height": 454.65625
+        },
+        "chrome": [
+          {
+            "left": 16,
+            "top": 18,
+            "right": 146.984375,
+            "bottom": 42,
+            "width": 130.984375,
+            "height": 24
+          },
+          {
+            "left": 16,
+            "top": 60,
+            "right": 374,
+            "bottom": 76.796875,
+            "width": 358,
+            "height": 16.796875
+          },
+          {
+            "left": 332,
+            "top": 16,
+            "right": 374,
+            "bottom": 58,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 390,
+        "vh": 844,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(1,0)",
+        "card": {
+          "left": 23.951996712572544,
+          "top": 75.34261128002075,
+          "right": 379.0122008057871,
+          "bottom": 315.6337173001488,
+          "width": 355.0602040932145,
+          "height": 240.29110602012807,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 16,
+          "top": 88,
+          "right": 374,
+          "bottom": 311.75,
+          "width": 358,
+          "height": 223.75
+        },
+        "panelText": {
+          "left": 16,
+          "top": 331.75,
+          "right": 374,
+          "bottom": 786.40625,
+          "width": 358,
+          "height": 454.65625
+        },
+        "chrome": [
+          {
+            "left": 16,
+            "top": 18,
+            "right": 146.984375,
+            "bottom": 42,
+            "width": 130.984375,
+            "height": 24
+          },
+          {
+            "left": 16,
+            "top": 60,
+            "right": 374,
+            "bottom": 76.796875,
+            "width": 358,
+            "height": 16.796875
+          },
+          {
+            "left": 332,
+            "top": 16,
+            "right": 374,
+            "bottom": 58,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 390,
+        "vh": 844,
+        "chromeHits": [
+          "tagline by 1.5 px (box [16,60 → 374,77])"
+        ]
+      },
+      {
+        "pointer": "(0,1)",
+        "card": {
+          "left": 13.067260589415786,
+          "top": 82.90810057512822,
+          "right": 377.03915852183536,
+          "bottom": 313.00035605239856,
+          "width": 363.97189793241955,
+          "height": 230.09225547727033,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 16,
+          "top": 88,
+          "right": 374,
+          "bottom": 311.75,
+          "width": 358,
+          "height": 223.75
+        },
+        "panelText": {
+          "left": 16,
+          "top": 331.75,
+          "right": 374,
+          "bottom": 786.40625,
+          "width": 358,
+          "height": 454.65625
+        },
+        "chrome": [
+          {
+            "left": 16,
+            "top": 18,
+            "right": 146.984375,
+            "bottom": 42,
+            "width": 130.984375,
+            "height": 24
+          },
+          {
+            "left": 16,
+            "top": 60,
+            "right": 374,
+            "bottom": 76.796875,
+            "width": 358,
+            "height": 16.796875
+          },
+          {
+            "left": 332,
+            "top": 16,
+            "right": 374,
+            "bottom": 58,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 390,
+        "vh": 844,
+        "chromeHits": []
+      },
+      {
+        "pointer": "(0,-1)",
+        "card": {
+          "left": 13.045406129633987,
+          "top": 93.86701645758329,
+          "right": 376.9554074150015,
+          "bottom": 309.38254263800025,
+          "width": 363.9100012853675,
+          "height": 215.51552618041694,
+          "progress": 1,
+          "alpha": 1
+        },
+        "slot": {
+          "left": 16,
+          "top": 88,
+          "right": 374,
+          "bottom": 311.75,
+          "width": 358,
+          "height": 223.75
+        },
+        "panelText": {
+          "left": 16,
+          "top": 331.75,
+          "right": 374,
+          "bottom": 786.40625,
+          "width": 358,
+          "height": 454.65625
+        },
+        "chrome": [
+          {
+            "left": 16,
+            "top": 18,
+            "right": 146.984375,
+            "bottom": 42,
+            "width": 130.984375,
+            "height": 24
+          },
+          {
+            "left": 16,
+            "top": 60,
+            "right": 374,
+            "bottom": 76.796875,
+            "width": 358,
+            "height": 16.796875
+          },
+          {
+            "left": 332,
+            "top": 16,
+            "right": 374,
+            "bottom": 58,
+            "width": 42,
+            "height": 42
+          }
+        ],
+        "vw": 390,
+        "vh": 844,
+        "chromeHits": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+<!--
+  body.html — all page markup (brief §3–§6, §10–§12, §14; ids/classes per design.md).
+  head.html ends inside the head element (no closing head tag, no body tag): the HTML parser closes head and
+  opens body implicitly at the main element below. tail.html closes body and html. This Part opens and closes main.vx#vx.
+  Filled by JS from dataCampaigns (left empty here on purpose):
+    #counterStrip "01"…"14", #metaStack lines, #titleStack headings, #ticks buttons (ui.js);
+    #indexList rows and the case panel fields #caseDot #caseNo #caseBrand #caseTitle #caseText
+    .vx-stat-v / .vx-stat-l #caseRole #caseChannels (dialogs.js); #fallback row (main.js).
+  Toggled by JS: inert + aria-expanded on #contactPop/#contactBtn, #index/#indexBtn, inert on #case;
+  #live text "Email copied"; the hidden attribute on #fallback.
+-->
+<main class="vx" id="vx" data-theme="dark" style="--n: 14">
+  <!-- Classic (non-module) script: applies the remembered theme before first paint, so a light
+       page does not flash dark while three.js loads. main.js re-applies it on boot. -->
+  <script>
+    try {
+      var rwTheme = window.localStorage.getItem("rw-theme");
+      if (rwTheme === "light" || rwTheme === "dark") {
+        document.getElementById("vx").setAttribute("data-theme", rwTheme);
+        var rwMeta = document.getElementById("themeColor");
+        if (rwMeta) rwMeta.setAttribute("content", rwTheme === "light" ? "#f5f3f2" : "#0d0809");
+      }
+    } catch (e) {}
+  </script>
+  <div class="vx-pin">
+
+    <div class="vx-stage" id="stage" tabindex="0" role="group" aria-roledescription="carousel" aria-label="14 campaigns. Scroll or use the arrow keys to move through them, Enter to open the one in front.">
+      <canvas class="vx-canvas" id="gl" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="vx-fallback" id="fallback" aria-label="Campaigns" hidden></div>
+
+    <header class="vx-top">
+      <a class="vx-word" href="/">Redline Works</a>
+      <p class="vx-tag">Motorsport ad studio, Turin</p>
+      <nav class="vx-nav" aria-label="Main">
+        <button class="vx-btn vx-theme" id="themeBtn" type="button" aria-label="Switch theme">
+          <svg class="vx-theme-ico" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <g class="vx-sun">
+              <circle cx="10" cy="10" r="3.6"/>
+              <path d="M10 1.8v2M10 16.2v2M1.8 10h2M16.2 10h2M4.2 4.2l1.42 1.42M14.38 14.38l1.42 1.42M4.2 15.8l1.42-1.42M14.38 5.62l1.42-1.42"/>
+            </g>
+            <path class="vx-moon" d="M15.6 12.4A6.2 6.2 0 0 1 7.6 4.4a6.2 6.2 0 1 0 8 8Z"/>
+          </svg>
+        </button>
+        <button class="vx-btn" id="indexBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="index">Index<sup class="vx-sup">14</sup></button>
+        <button class="vx-btn" id="contactBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="contactPop">Contact</button>
+        <div class="vx-pop" id="contactPop" role="dialog" aria-label="Contact" inert>
+          <p class="vx-pop-text">We make race campaigns people stop to watch. Fourteen projects, five seasons, one rule: if it looks slow, shoot it again.</p>
+          <button class="vx-copy" id="copyBtn" type="button">
+            <span class="vx-copy-text">hello@redlineworks.studio</span>
+            <span class="vx-copy-ico" aria-hidden="true">
+              <svg class="vx-ico-copy" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="7.2" y="7.2" width="9.3" height="9.3" rx="2"/>
+                <path d="M12.8 7.2V5.2a1.7 1.7 0 0 0-1.7-1.7H5.2a1.7 1.7 0 0 0-1.7 1.7v5.9a1.7 1.7 0 0 0 1.7 1.7h2"/>
+              </svg>
+              <svg class="vx-ico-check" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path class="vx-check" d="M4.5 10.5l3.6 3.6 7.4-7.6" pathLength="18" stroke-dasharray="18" stroke-dashoffset="18"/>
+              </svg>
+            </span>
+          </button>
+          <span class="vx-sr" id="live" role="status" aria-live="polite"></span>
+          <div class="vx-links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://vimeo.com/" target="_blank" rel="noopener noreferrer">Vimeo</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="vx-cap">
+      <div class="vx-count" id="counter">
+        <span class="vx-count-win"><span class="vx-count-strip" id="counterStrip"></span></span>
+        <span class="vx-count-total">/ 14</span>
+      </div>
+      <div class="vx-meta" id="metaStack"></div>
+      <p class="vx-hint" id="hint">Scroll to travel · click a card to open</p>
+      <div class="vx-titles" id="titleStack"></div>
+    </div>
+
+    <div class="vx-meter">
+      <div class="vx-ticks" id="ticks" role="group" aria-label="Campaigns"></div>
+      <div class="vx-bar" aria-hidden="true"><div class="vx-bar-fill" id="barFill"></div></div>
+    </div>
+
+    <div class="vx-follow" id="pill" aria-hidden="true">
+      <span class="vx-follow-dot" id="pillDot"></span>
+      <span class="vx-follow-name" id="pillName"></span>
+      <span class="vx-follow-view">View</span>
+    </div>
+
+    <div class="vx-case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseBrand" inert>
+      <div class="vx-slot" id="caseSlot" aria-hidden="true"></div>
+      <div class="vx-panel" id="casePanel">
+        <p class="vx-case-no"><span class="vx-case-dot" id="caseDot" aria-hidden="true"></span><span id="caseNo"></span></p>
+        <h2 class="vx-case-brand" id="caseBrand"></h2>
+        <p class="vx-case-title" id="caseTitle"></p>
+        <p class="vx-case-text" id="caseText"></p>
+        <div class="vx-stats" id="caseStats">
+          <div class="vx-stat"><span class="vx-stat-v"></span><span class="vx-stat-l"></span></div>
+          <div class="vx-stat"><span class="vx-stat-v"></span><span class="vx-stat-l"></span></div>
+        </div>
+        <dl class="vx-facts">
+          <div class="vx-fact"><dt>Role</dt><dd id="caseRole"></dd></div>
+          <div class="vx-fact"><dt>Channels</dt><dd id="caseChannels"></dd></div>
+        </dl>
+        <div class="vx-actions">
+          <button class="vx-cta" id="caseLink" type="button">Full case study <span class="vx-cta-arrow" aria-hidden="true">↗</span></button>
+          <button class="vx-round" id="casePrev" type="button" aria-label="Previous case">
+            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>
+          </button>
+          <button class="vx-round" id="caseNext" type="button" aria-label="Next case">
+            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg>
+          </button>
+        </div>
+      </div>
+      <button class="vx-round vx-close" id="caseClose" type="button" aria-label="Close case study">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5 5 15"/></svg>
+      </button>
+    </div>
+
+    <div class="vx-index" id="index" role="dialog" aria-label="Index" inert>
+      <div class="vx-index-list" id="indexList"></div>
+    </div>
+
+  </div>
+</main>
